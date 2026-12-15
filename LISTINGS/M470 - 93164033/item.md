@@ -17,8 +17,8 @@ The WBS 470 is one of my "go to" preamps for miking bases, kick drums, and anyth
 
 I will ship internationally, non US buyers must contact me for shipping info.
 
-![M470 - Input Module - 93164033 - 01.jpg](<M470 - Input Module - 93164033 - 01.jpg>)
-![M470 - Input Module - 93164033 - 02.jpg](<M470 - Input Module - 93164033 - 02.jpg>)
-![M470 - Input Module - 93164033 - 03.jpg](<M470 - Input Module - 93164033 - 03.jpg>)
-![M470 - Input Module - 93164033 - 04.jpg](<M470 - Input Module - 93164033 - 04.jpg>)
-![M470 - Input Module - 93164033 - 05.jpg](<M470 - Input Module - 93164033 - 05.jpg>)
+![M470 - Input Module - 93164033 - 01.jpg](<93164033 - 01.jpg>)
+![M470 - Input Module - 93164033 - 02.jpg](<93164033 - 02.jpg>)
+![M470 - Input Module - 93164033 - 03.jpg](<93164033 - 03.jpg>)
+![M470 - Input Module - 93164033 - 04.jpg](<93164033 - 04.jpg>)
+![M470 - Input Module - 93164033 - 05.jpg](<93164033 - 05.jpg>)

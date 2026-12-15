@@ -23,6 +23,6 @@ warm, fat tone
 
 Listing is for all modules - sold as a raw module with edge connector for racking
 
-![M470 - Input Module - 92195624 - 01.jpg](<M470 - Input Module - 92195624 - 01.jpg>)
-![M470 - Input Module - 92195624 - 02.jpg](<M470 - Input Module - 92195624 - 02.jpg>)
-![M470 - Input Module - 92195624 - 03.jpg](<M470 - Input Module - 92195624 - 03.jpg>)
+![M470 - Input Module - 92195624 - 01.jpg](<92195624 - 01.jpg>)
+![M470 - Input Module - 92195624 - 02.jpg](<92195624 - 02.jpg>)
+![M470 - Input Module - 92195624 - 03.jpg](<92195624 - 03.jpg>)

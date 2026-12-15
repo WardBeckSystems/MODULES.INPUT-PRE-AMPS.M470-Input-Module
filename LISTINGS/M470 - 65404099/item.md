@@ -19,9 +19,9 @@ Shipping charge is an estimate. If actual shipping is less than the estimate, co
 
 International buyers please contact me for shipping estimate.
 
-![M470 - Input Module - 65404099 - 01.jpg](<M470 - Input Module - 65404099 - 01.jpg>)
-![M470 - Input Module - 65404099 - 02.jpg](<M470 - Input Module - 65404099 - 02.jpg>)
-![M470 - Input Module - 65404099 - 03.jpg](<M470 - Input Module - 65404099 - 03.jpg>)
-![M470 - Input Module - 65404099 - 04.jpg](<M470 - Input Module - 65404099 - 04.jpg>)
-![M470 - Input Module - 65404099 - 05.jpg](<M470 - Input Module - 65404099 - 05.jpg>)
-![M470 - Input Module - 65404099 - 06.jpg](<M470 - Input Module - 65404099 - 06.jpg>)
+![M470 - Input Module - 65404099 - 01.jpg](<65404099 - 01.jpg>)
+![M470 - Input Module - 65404099 - 02.jpg](<65404099 - 02.jpg>)
+![M470 - Input Module - 65404099 - 03.jpg](<65404099 - 03.jpg>)
+![M470 - Input Module - 65404099 - 04.jpg](<65404099 - 04.jpg>)
+![M470 - Input Module - 65404099 - 05.jpg](<65404099 - 05.jpg>)
+![M470 - Input Module - 65404099 - 06.jpg](<65404099 - 06.jpg>)

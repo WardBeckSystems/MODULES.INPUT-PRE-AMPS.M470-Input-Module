@@ -23,8 +23,8 @@ Each channel has Input and Output Gain, which you will have to play with for the
 
 As for shipping, I'll pull each channel and wrap them individually as well as the other pieces. &nbsp;I rather take a hit on shipping and get them there safe!
 
-![M470 - Input Module - 45756881 - 01.jpg](<M470 - Input Module - 45756881 - 01.jpg>)
-![M470 - Input Module - 45756881 - 02.jpg](<M470 - Input Module - 45756881 - 02.jpg>)
-![M470 - Input Module - 45756881 - 03.jpg](<M470 - Input Module - 45756881 - 03.jpg>)
-![M470 - Input Module - 45756881 - 04.jpg](<M470 - Input Module - 45756881 - 04.jpg>)
-![M470 - Input Module - 45756881 - 05.jpg](<M470 - Input Module - 45756881 - 05.jpg>)
+![M470 - Input Module - 45756881 - 01.jpg](<45756881 - 01.jpg>)
+![M470 - Input Module - 45756881 - 02.jpg](<45756881 - 02.jpg>)
+![M470 - Input Module - 45756881 - 03.jpg](<45756881 - 03.jpg>)
+![M470 - Input Module - 45756881 - 04.jpg](<45756881 - 04.jpg>)
+![M470 - Input Module - 45756881 - 05.jpg](<45756881 - 05.jpg>)

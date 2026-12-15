@@ -46,8 +46,8 @@ high pass filters with 3 settings 70-100-150
 
   phantom switches light up red when on
 
-![M470 - Input Module - 39970244 - 01.jpg](<M470 - Input Module - 39970244 - 01.jpg>)
-![M470 - Input Module - 39970244 - 02.jpg](<M470 - Input Module - 39970244 - 02.jpg>)
-![M470 - Input Module - 39970244 - 03.jpg](<M470 - Input Module - 39970244 - 03.jpg>)
-![M470 - Input Module - 39970244 - 04.jpg](<M470 - Input Module - 39970244 - 04.jpg>)
-![M470 - Input Module - 39970244 - 05.jpg](<M470 - Input Module - 39970244 - 05.jpg>)
+![M470 - Input Module - 39970244 - 01.jpg](<39970244 - 01.jpg>)
+![M470 - Input Module - 39970244 - 02.jpg](<39970244 - 02.jpg>)
+![M470 - Input Module - 39970244 - 03.jpg](<39970244 - 03.jpg>)
+![M470 - Input Module - 39970244 - 04.jpg](<39970244 - 04.jpg>)
+![M470 - Input Module - 39970244 - 05.jpg](<39970244 - 05.jpg>)

@@ -21,8 +21,8 @@ WBS is commonly referred to as the Canadian Neve. Known for great build quality 
 
 Currently using a console and can sell these to someone to be more actively used.&nbsp;
 
-![M470 - Input Module - 6597910 - 01.jpg](<M470 - Input Module - 6597910 - 01.jpg>)
-![M470 - Input Module - 6597910 - 02.jpg](<M470 - Input Module - 6597910 - 02.jpg>)
-![M470 - Input Module - 6597910 - 03.jpg](<M470 - Input Module - 6597910 - 03.jpg>)
-![M470 - Input Module - 6597910 - 04.jpg](<M470 - Input Module - 6597910 - 04.jpg>)
-![M470 - Input Module - 6597910 - 05.jpg](<M470 - Input Module - 6597910 - 05.jpg>)
+![M470 - Input Module - 6597910 - 01.jpg](<6597910 - 01.jpg>)
+![M470 - Input Module - 6597910 - 02.jpg](<6597910 - 02.jpg>)
+![M470 - Input Module - 6597910 - 03.jpg](<6597910 - 03.jpg>)
+![M470 - Input Module - 6597910 - 04.jpg](<6597910 - 04.jpg>)
+![M470 - Input Module - 6597910 - 05.jpg](<6597910 - 05.jpg>)

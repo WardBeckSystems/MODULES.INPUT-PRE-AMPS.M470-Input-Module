@@ -30,9 +30,9 @@ International buyers please contact me for shipping estimate.
 Also, for international buyers, upon request I will re-wire these 220V for an additional charge of $25 US.  
    I charge actual shipping/insurance and if you've paid more than that I'll refund the difference.
 
-![M470 - Input Module - 19561997 - 01.jpg](<M470 - Input Module - 19561997 - 01.jpg>)
-![M470 - Input Module - 19561997 - 02.jpg](<M470 - Input Module - 19561997 - 02.jpg>)
-![M470 - Input Module - 19561997 - 03.jpg](<M470 - Input Module - 19561997 - 03.jpg>)
-![M470 - Input Module - 19561997 - 04.jpg](<M470 - Input Module - 19561997 - 04.jpg>)
-![M470 - Input Module - 19561997 - 05.jpg](<M470 - Input Module - 19561997 - 05.jpg>)
-![M470 - Input Module - 19561997 - 06.jpg](<M470 - Input Module - 19561997 - 06.jpg>)
+![M470 - Input Module - 19561997 - 01.jpg](<19561997 - 01.jpg>)
+![M470 - Input Module - 19561997 - 02.jpg](<19561997 - 02.jpg>)
+![M470 - Input Module - 19561997 - 03.jpg](<19561997 - 03.jpg>)
+![M470 - Input Module - 19561997 - 04.jpg](<19561997 - 04.jpg>)
+![M470 - Input Module - 19561997 - 05.jpg](<19561997 - 05.jpg>)
+![M470 - Input Module - 19561997 - 06.jpg](<19561997 - 06.jpg>)
